@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on an event manager website and also a movie website<br>i'm looking to get remote gigs and collaborate on full-stack jobs. I'm also a good graphic designer, and I try to add some of my designs to my websites. I'm also good at Figma and Framer Motion, about 60% skilled.
+I'm currently working on an event management website with a team of devs and a movie website. <br> I'm looking to get remote gigs and collaborate on full-stack jobs. I'm also a good graphic designer, and I try to add some of my designs to my websites. I'm also good at Figma and Framer Motion, about 60% skilled.
 
 
 # 💻 Tech Stack:
